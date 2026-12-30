@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://divyansh9101.github.io/portfolio-new/sitemap.xml
